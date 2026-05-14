@@ -29,9 +29,9 @@ export default function Hero() {
                 transition={{ delay: 0.3 }}
                 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight"
               >
-                You're Using AI Every Day.{" "}
-                <span className="text-[#FC8831]">
-                  You're Still Leaving Money on the Table.
+                <span className="block text-white">AI doesn't read minds.</span>
+                <span className="block font-cursive text-[#FC8831] font-normal text-5xl md:text-6xl lg:text-7xl mt-1">
+                  It reads instructions.
                 </span>
               </motion.h1>
 
@@ -41,8 +41,7 @@ export default function Hero() {
                 transition={{ delay: 0.4 }}
                 className="text-lg md:text-xl text-[var(--text-secondary)] leading-relaxed"
               >
-                Learning how to communicate with AI clearly to get faster,
-                better, monetizable results.
+                And you've been giving it the wrong ones. The complete two-part system for getting AI to do exactly what you mean, every single time.
               </motion.p>
             </div>
 

@@ -69,10 +69,10 @@ export default function Pricing() {
               <div className="mb-6 md:mb-8">
                 <div className="flex items-baseline gap-2 mb-2">
                   <span className="text-4xl sm:text-5xl md:text-6xl font-bold text-white">
-                    ₦3,500/
+                    $10
                   </span>
-                  <span className="text-3xl sm:text-4xl md:text-5xl text-gray-400 font-semibold">
-                    $2.46
+                  <span className="text-2xl sm:text-3xl md:text-4xl text-gray-400 font-semibold">
+                    / ₦15,000
                   </span>
                 </div>
                 <span className="text-gray-400 text-base md:text-lg">

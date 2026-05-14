@@ -26,16 +26,16 @@ export default function FinalCTA() {
             </div>
 
             {/* Headline */}
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-white tracking-[-3px]">
-              Clearer Thinking. Better Results.
-              <br />
-              <span className="text-[#FC8831]">More Leverage.</span>
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+              <span className="block text-white tracking-normal">Stop letting AI guess what you mean.</span>
+              <span className="block font-cursive text-[#FC8831] font-normal text-5xl md:text-6xl lg:text-7xl mt-1 tracking-normal">
+                Give it no choice but to get it right.
+              </span>
             </h2>
 
             {/* Description */}
             <p className="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
-              Stop guessing. Start understanding. Get the mental models that
-              separate AI beginners from AI power users.
+              Both books. One system. $10, today.
             </p>
 
             {/* CTA Button */}
@@ -46,10 +46,7 @@ export default function FinalCTA() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-8 py-4 bg-[#FC8831] hover:bg-[#FD9A4A] text-white font-semibold text-lg rounded-full transition-colors"
               >
-                <span className="hidden sm:inline">
-                  Get Mastering Prompting
-                </span>
-                <span className="sm:hidden">Get the Book</span>
+                <span>Get Both Books Now</span>
                 <ArrowRight className="w-5 h-5" />
               </a>
             </div>

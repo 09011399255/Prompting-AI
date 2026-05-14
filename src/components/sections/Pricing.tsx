@@ -4,23 +4,19 @@ import { motion } from "framer-motion";
 import { Check } from "lucide-react";
 
 const features = [
-  "Complete prompting framework",
-  "Real-world examples & case studies",
-  "Beginner to advanced techniques",
-  "Monetization strategies included",
-  "Works with any AI model",
-  "Lifetime access to updates",
+  "Mastering Prompting — complete guide (PDF)",
+  "Intent Vault — free bonus book (PDF)",
+  "Instant download, keep forever",
+  "Works with ChatGPT, Claude, Gemini & all AI tools",
+  "Built for complete beginners, useful for everyone",
 ];
 
 const earlyReaderFeatures = [
-  "Everything in the main book",
-  "How to communicate your intent so AI understands",
-  "How to use evaluative vs operational languages in prompts",
-  "How to reverse engineer what you mean in prompts",
-  "When to discuss with vs when to instruct AI models",
-  "Applying intent across workflows",
-  "The Evaluative Language Reference",
-  "High-Frequency Evaluative Words, Translated",
+  "The most common vague words people use — and why they fail",
+  "Direct word replacements with real prompt examples",
+  "How to make your intent so clear AI has no choice but to deliver",
+  "Covers intent words across writing, image, code, and analysis prompts",
+  "The book that makes Mastering Prompting complete",
 ];
 
 export default function Pricing() {
@@ -65,25 +61,27 @@ export default function Pricing() {
               >
                 {/* Badge */}
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-12 h-12 rounded-full bg-[#FC8831] flex items-center justify-center">
+                  <div className="w-12 h-12 rounded-full bg-[#FC8831] flex items-center justify-center flex-shrink-0">
                     <div className="w-6 h-6 rounded-full border-4 border-black" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold text-white">Pricing</h3>
-                    <p className="text-sm text-gray-400">
-                      For freelancers, entrepreneurs & businesses.
+                    <h3 className="text-xl font-bold text-white text-left">
+                      THE BUNDLE
+                    </h3>
+                    <p className="text-sm text-gray-400 text-left">
+                      Everything you need to make AI actually work for you.
                     </p>
                   </div>
                 </div>
 
                 {/* Price */}
-                <div className="mb-6 md:mb-8">
+                <div className="mb-6 md:mb-8 text-left">
                   <div className="flex items-baseline gap-2 mb-2">
                     <span className="text-4xl sm:text-5xl md:text-6xl font-bold text-white tracking-[-3px]">
-                      ₦3,500/
+                      $10
                     </span>
-                    <span className="text-3xl sm:text-4xl md:text-5xl text-gray-400 font-semibold">
-                      $2.46
+                    <span className="text-2xl sm:text-3xl md:text-4xl text-gray-400 font-semibold">
+                      / ₦15,000
                     </span>
                   </div>
                   <span className="text-gray-400 text-base md:text-lg">
@@ -144,34 +142,37 @@ export default function Pricing() {
               >
                 {/* Popular Badge */}
                 <div className="absolute top-4 right-4 bg-[#FC8831] text-white text-xs font-bold px-3 py-1 rounded-full">
-                  POPULAR
+                  FREE BONUS
                 </div>
 
                 {/* Badge */}
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-12 h-12 rounded-full bg-[#FC8831] flex items-center justify-center">
+                  <div className="w-12 h-12 rounded-full bg-[#FC8831] flex items-center justify-center flex-shrink-0">
                     <div className="w-6 h-6 rounded-full border-4 border-black" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold text-white">
-                      Early Readers
+                    <h3 className="text-xl font-bold text-white text-left">
+                      BOOK 02 — INTENT VAULT
                     </h3>
-                    <p className="text-sm text-gray-400">
-                      Get 2 books for the price of 1!
+                    <p className="text-sm text-[#FC8831] font-semibold text-left">
+                      The Upgrade
                     </p>
                   </div>
                 </div>
 
                 {/* Price */}
-                <div className="mb-6 md:mb-8">
-                  <div className="flex items-baseline gap-2 mb-2">
-                    <span className="text-4xl sm:text-5xl md:text-6xl font-bold text-white tracking-[-3px]">
-                      ₦3,500
+                <div className="mb-6 md:mb-8 text-left">
+                  <div className="flex items-baseline gap-2 mb-1">
+                    <span className="text-3xl font-bold text-gray-500 line-through">
+                      $5
+                    </span>
+                    <span className="text-4xl sm:text-5xl font-bold text-[#FC8831]">
+                      FREE
                     </span>
                   </div>
-                  <span className="text-[#FC8831] text-base md:text-lg font-semibold">
-                    + One FREE Speak AI book
-                  </span>
+                  <p className="text-gray-300 text-sm md:text-base leading-relaxed mt-2 font-medium">
+                    Kill the vague words silently destroying your outputs. Included absolutely free with your purchase today.
+                  </p>
                 </div>
 
                 {/* CTA Button */}
@@ -181,7 +182,7 @@ export default function Pricing() {
                   rel="noopener noreferrer"
                   className="block w-full py-3 md:py-4 bg-[#FC8831] hover:bg-[#FD9A4A] text-white text-center font-semibold rounded-full mb-6 md:mb-8 transition-colors text-base md:text-lg"
                 >
-                  Claim Your Spot
+                  Get Both Books Now
                 </a>
 
                 {/* Features */}

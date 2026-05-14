@@ -6,34 +6,49 @@ import { Plus, Minus, Phone } from "lucide-react";
 
 const faqs = [
   {
-    question: "Is this for beginners?",
+    question: "Is this for complete beginners?",
     answer:
-      "Yes, but not in a condescending way. We assume you're intelligent and can think. The book starts with foundational principles and builds up to advanced techniques. No prior AI experience needed—just a willingness to think clearly.",
+      "Absolutely. If you've opened ChatGPT even once and felt like it wasn't giving you what you wanted, this was written specifically for you. No technical background needed.",
   },
   {
-    question: "Will this work with any AI model?",
+    question: "Who is this bundle specifically for?",
     answer:
-      "Absolutely. The principles taught in this book apply to ChatGPT, Claude, Gemini, and any other language model. This isn't about memorizing specific prompts—it's about understanding how to communicate effectively with AI.",
+      "It is built for anyone who uses AI to create, analyze, or work faster. Whether you're a student writing research papers, a business owner scaling operations, an entrepreneur building products, a developer debugging code, or a designer generating visual assets — this system gives you the exact language to make AI execute your vision flawlessly.",
   },
   {
-    question: "Is this another prompt template book?",
+    question: "What if I already know the basics of prompting?",
     answer:
-      "No. This is a framework for thinking. Templates break when contexts change. But when you understand the underlying logic, you can create effective prompts for any situation.",
+      'Intent Vault alone will change how you work. Most people who consider themselves "experienced" with AI are still making every mistake that book covers. The vague word problem is almost universal.',
   },
   {
-    question: "How long is the book?",
+    question: "Does this apply to Claude, Gemini, or Midjourney, or only ChatGPT?",
     answer:
-      "Concise enough to respect your time, comprehensive enough to transform your AI usage. Every page is intentional. No filler, no fluff—just actionable knowledge you can apply immediately.",
+      "The system is completely platform-agnostic. While we provide clear examples from top models, the underlying principles of intent translation apply perfectly to ChatGPT, Claude, Gemini, and even specialized image or coding models. Once you learn how to instruct AI properly, it works everywhere.",
   },
   {
-    question: "Is it relevant for Nigerian/African professionals?",
+    question: "In what format are the books delivered?",
     answer:
-      "Absolutely. The principles are universal, but the perspective acknowledges real-world contexts that African professionals face. Clear thinking and effective communication transcend borders.",
+      "Both books are delivered instantly as premium, fully searchable PDFs. You can easily read them on your laptop, tablet, or smartphone, or keep them open as a quick reference while you work.",
   },
   {
-    question: "What if I already use AI regularly?",
+    question: "How long will it take me to read and apply this?",
     answer:
-      'Then you\'ll benefit even more. Most "power users" are still operating inefficiently because they never learned the fundamentals. This book will refine and elevate your existing skills.',
+      "We stripped out all the fluff and generic filler. You can read both guides in a single afternoon and start applying the intent-translation system in your very next prompt. It's built for busy professionals who need immediate leverage.",
+  },
+  {
+    question: "How do I get both books?",
+    answer:
+      "When you purchase through Selar, you get instant access to both books as a download. One purchase, both books, immediately.",
+  },
+  {
+    question: "Is my payment secure, and what methods are accepted?",
+    answer:
+      "Yes, our secure checkout handles all major international credit/debit cards, Apple Pay, Google Pay, and local options. Your payment is fully encrypted, and your download links are sent immediately upon purchase.",
+  },
+  {
+    question: "Why is it only $10?",
+    answer:
+      "Because we'd rather 1,000 people use this and genuinely transform how they work with AI than charge $97 and have it sit on a shelf. This is priced to be a no-brainer decision.",
   },
 ];
 

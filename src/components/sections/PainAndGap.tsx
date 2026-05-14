@@ -34,13 +34,14 @@ export default function PainAndGap() {
           viewport={{ once: true }}
           className="text-center space-y-4 mb-16"
         >
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-[-3px]">
-            Why Most People{" "}
-            <span className="text-[#FC8831]">Struggle with AI</span>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
+            <span className="block text-white tracking-normal">You type a prompt. AI responds.</span>
+            <span className="block font-cursive text-[#FC8831] font-normal text-5xl md:text-6xl lg:text-7xl mt-1 tracking-normal">
+              Something's always off.
+            </span>
           </h2>
-          <p className="text-lg text-[var(--text-secondary)] max-w-2xl mx-auto">
-            It's not about memorizing prompt templates. It's about thinking
-            differently.
+          <p className="text-lg text-[var(--text-secondary)] max-w-3xl mx-auto leading-relaxed">
+            It looked intelligent. But it didn't do what you wanted. So you try again. And again. The problem isn't ChatGPT. It isn't the AI. It's the words you're using to talk to it — and you don't even know which words are hurting you
           </p>
         </motion.div>
 
