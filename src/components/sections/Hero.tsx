@@ -34,10 +34,12 @@ export default function Hero() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.3 }}
-                className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-white tracking-[-3px]"
+                className="leading-tight"
               >
-                <span className="block text-white tracking-normal">AI doesn't read minds.</span>
-                <span className="block font-cursive text-[#FC8831] font-normal text-5xl md:text-6xl lg:text-7xl mt-1 tracking-normal">
+                <span className="block text-5xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-normal">
+                  AI doesn't read minds.
+                </span>
+                <span className="block font-cursive text-[#FC8831] font-normal text-6xl md:text-7xl lg:text-8xl mt-2 tracking-normal">
                   It reads instructions.
                 </span>
               </motion.h1>
